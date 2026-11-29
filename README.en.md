@@ -165,8 +165,8 @@ Open for freelance, collabs, or just talk — reach me out on **[Telegram](https
 
 <!-- QUOTE_START -->
 <p align="center">
-  <em>“He that observeth the wind shall not sow; and he that regardeth the clouds shall not reap.”</em><br>
-  <sup>— Ecclesiastes 11:4</sup>
+  <em>“And the light shineth in darkness; and the darkness comprehended it not.”</em><br>
+  <sup>— John 1:5</sup>
 </p>
 <!-- QUOTE_END -->
 
