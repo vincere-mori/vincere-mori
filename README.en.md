@@ -165,8 +165,8 @@ Open for freelance, collabs, or just talk — reach me out on **[Telegram](https
 
 <!-- QUOTE_START -->
 <p align="center">
-  <em>“And the light shineth in darkness; and the darkness comprehended it not.”</em><br>
-  <sup>— John 1:5</sup>
+  <em>“And ye shall know the truth, and the truth shall make you free.”</em><br>
+  <sup>— John 8:32</sup>
 </p>
 <!-- QUOTE_END -->
 
