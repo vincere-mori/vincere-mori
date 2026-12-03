@@ -165,8 +165,8 @@ Open for freelance, collabs, or just talk — reach me out on **[Telegram](https
 
 <!-- QUOTE_START -->
 <p align="center">
-  <em>“All things whatsoever ye would that men should do to you, do ye even so to them.”</em><br>
-  <sup>— Matthew 7:12</sup>
+  <em>“Greater love hath no man than this, that a man lay down his life for his friends.”</em><br>
+  <sup>— John 15:13</sup>
 </p>
 <!-- QUOTE_END -->
 
