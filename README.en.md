@@ -165,8 +165,8 @@ Open for freelance, collabs, or just talk — reach me out on **[Telegram](https
 
 <!-- QUOTE_START -->
 <p align="center">
-  <em>“He that is slow to anger is better than the mighty; and he that ruleth his spirit than he that taketh a city.”</em><br>
-  <sup>— Proverbs 16:32</sup>
+  <em>“To every thing there is a season, and a time to every purpose under the heaven.”</em><br>
+  <sup>— Ecclesiastes 3:1</sup>
 </p>
 <!-- QUOTE_END -->
 
