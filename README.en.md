@@ -165,8 +165,8 @@ Open for freelance, collabs, or just talk — reach me out on **[Telegram](https
 
 <!-- QUOTE_START -->
 <p align="center">
-  <em>“To every thing there is a season, and a time to every purpose under the heaven.”</em><br>
-  <sup>— Ecclesiastes 3:1</sup>
+  <em>“Seest thou a man diligent in his business? he shall stand before kings.”</em><br>
+  <sup>— Proverbs 22:29</sup>
 </p>
 <!-- QUOTE_END -->
 
