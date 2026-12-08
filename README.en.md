@@ -165,8 +165,8 @@ Open for freelance, collabs, or just talk — reach me out on **[Telegram](https
 
 <!-- QUOTE_START -->
 <p align="center">
-  <em>“Seest thou a man diligent in his business? he shall stand before kings.”</em><br>
-  <sup>— Proverbs 22:29</sup>
+  <em>“Be not overcome of evil, but overcome evil with good.”</em><br>
+  <sup>— Romans 12:21</sup>
 </p>
 <!-- QUOTE_END -->
 
