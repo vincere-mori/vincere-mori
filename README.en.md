@@ -165,8 +165,8 @@ Open for freelance, collabs, or just talk — reach me out on **[Telegram](https
 
 <!-- QUOTE_START -->
 <p align="center">
-  <em>“But to do good and to communicate forget not: for with such sacrifices God is well pleased.”</em><br>
-  <sup>— Hebrews 13:16</sup>
+  <em>“A merry heart doeth good like a medicine.”</em><br>
+  <sup>— Proverbs 17:22</sup>
 </p>
 <!-- QUOTE_END -->
 
