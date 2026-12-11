@@ -165,8 +165,8 @@ Open for freelance, collabs, or just talk — reach me out on **[Telegram](https
 
 <!-- QUOTE_START -->
 <p align="center">
-  <em>“A merry heart doeth good like a medicine.”</em><br>
-  <sup>— Proverbs 17:22</sup>
+  <em>“Pride goeth before destruction, and an haughty spirit before a fall.”</em><br>
+  <sup>— Proverbs 16:18</sup>
 </p>
 <!-- QUOTE_END -->
 
