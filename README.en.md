@@ -165,8 +165,8 @@ Open for freelance, collabs, or just talk — reach me out on **[Telegram](https
 
 <!-- QUOTE_START -->
 <p align="center">
-  <em>“Pride goeth before destruction, and an haughty spirit before a fall.”</em><br>
-  <sup>— Proverbs 16:18</sup>
+  <em>“Seest thou a man diligent in his business? he shall stand before kings.”</em><br>
+  <sup>— Proverbs 22:29</sup>
 </p>
 <!-- QUOTE_END -->
 
