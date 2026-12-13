@@ -165,8 +165,8 @@ Open for freelance, collabs, or just talk — reach me out on **[Telegram](https
 
 <!-- QUOTE_START -->
 <p align="center">
-  <em>“Seest thou a man diligent in his business? he shall stand before kings.”</em><br>
-  <sup>— Proverbs 22:29</sup>
+  <em>“The spirit indeed is willing, but the flesh is weak.”</em><br>
+  <sup>— Matthew 26:41</sup>
 </p>
 <!-- QUOTE_END -->
 
