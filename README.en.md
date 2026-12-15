@@ -165,8 +165,8 @@ Open for freelance, collabs, or just talk — reach me out on **[Telegram](https
 
 <!-- QUOTE_START -->
 <p align="center">
-  <em>“The spirit indeed is willing, but the flesh is weak.”</em><br>
-  <sup>— Matthew 26:41</sup>
+  <em>“Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you.”</em><br>
+  <sup>— Matthew 7:7</sup>
 </p>
 <!-- QUOTE_END -->
 
