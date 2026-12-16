@@ -165,8 +165,8 @@ Open for freelance, collabs, or just talk — reach me out on **[Telegram](https
 
 <!-- QUOTE_START -->
 <p align="center">
-  <em>“Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you.”</em><br>
-  <sup>— Matthew 7:7</sup>
+  <em>“But be ye doers of the word, and not hearers only, deceiving your own selves.”</em><br>
+  <sup>— James 1:22</sup>
 </p>
 <!-- QUOTE_END -->
 
