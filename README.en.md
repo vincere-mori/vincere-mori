@@ -165,8 +165,8 @@ Open for freelance, collabs, or just talk — reach me out on **[Telegram](https
 
 <!-- QUOTE_START -->
 <p align="center">
-  <em>“But be ye doers of the word, and not hearers only, deceiving your own selves.”</em><br>
-  <sup>— James 1:22</sup>
+  <em>“Be not overcome of evil, but overcome evil with good.”</em><br>
+  <sup>— Romans 12:21</sup>
 </p>
 <!-- QUOTE_END -->
 
