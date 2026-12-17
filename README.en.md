@@ -165,8 +165,8 @@ Open for freelance, collabs, or just talk — reach me out on **[Telegram](https
 
 <!-- QUOTE_START -->
 <p align="center">
-  <em>“Be not overcome of evil, but overcome evil with good.”</em><br>
-  <sup>— Romans 12:21</sup>
+  <em>“Iron sharpeneth iron; so a man sharpeneth the countenance of his friend.”</em><br>
+  <sup>— Proverbs 27:17</sup>
 </p>
 <!-- QUOTE_END -->
 
