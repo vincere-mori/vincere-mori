@@ -165,8 +165,8 @@ Open for freelance, collabs, or just talk — reach me out on **[Telegram](https
 
 <!-- QUOTE_START -->
 <p align="center">
-  <em>“Tribulation worketh patience; and patience, experience; and experience, hope.”</em><br>
-  <sup>— Romans 5:3-4</sup>
+  <em>“Be not overcome of evil, but overcome evil with good.”</em><br>
+  <sup>— Romans 12:21</sup>
 </p>
 <!-- QUOTE_END -->
 
