@@ -165,8 +165,8 @@ Open for freelance, collabs, or just talk — reach me out on **[Telegram](https
 
 <!-- QUOTE_START -->
 <p align="center">
-  <em>“And the light shineth in darkness; and the darkness comprehended it not.”</em><br>
-  <sup>— John 1:5</sup>
+  <em>“Charity suffereth long, and is kind; charity envieth not; charity vaunteth not itself, is not puffed up.”</em><br>
+  <sup>— 1 Corinthians 13:4</sup>
 </p>
 <!-- QUOTE_END -->
 
