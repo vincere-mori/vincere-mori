@@ -165,8 +165,8 @@ Open for freelance, collabs, or just talk — reach me out on **[Telegram](https
 
 <!-- QUOTE_START -->
 <p align="center">
-  <em>“Let all your things be done with charity.”</em><br>
-  <sup>— 1 Corinthians 16:14</sup>
+  <em>“Hear counsel, and receive instruction, that thou mayest be wise in thy latter end.”</em><br>
+  <sup>— Proverbs 19:20</sup>
 </p>
 <!-- QUOTE_END -->
 
