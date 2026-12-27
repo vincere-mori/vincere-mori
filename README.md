@@ -77,60 +77,43 @@
 <img src="https://img.shields.io/badge/p5.js-ED225D?style=flat-square&logo=p5dotjs&logoColor=white" />
 
 ---
+
 ## Проекты
 
-### ML и данные
+### Роудмапы на 2027 год
 
 <table>
   <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/vincere-mori/csvscope">csvscope</a></h3>
-      <p>Сравнивает, как pandas и DuckDB читают один CSV. Показывает изменения значений, типов и числа строк.</p>
-      <a href="https://github.com/vincere-mori/csvscope/releases/download/v0.1.0/orders-report.html">HTML-отчёт</a>
+    <td width="50%" valign="top">
+      <a href="https://github.com/vincere-mori/ml-engineer-roadmap"><img width="100%" src="https://raw.githubusercontent.com/vincere-mori/ml-engineer-roadmap/main/assets/roadmap.svg" alt="ML Engineer Roadmap 2027" /></a>
+      <p>Распознавание цифр, прогноз оттока и выпуск модели. 61 вопрос для собеседований.</p>
+      <a href="https://github.com/vincere-mori/ml-engineer-roadmap#план-на-год">План на год</a> / <a href="https://github.com/vincere-mori/ml-engineer-roadmap#ml-coach-тренер-для-собесов">ML Coach</a>
     </td>
-    <td width="50%">
-      <h3><a href="https://github.com/vincere-mori/runmedic/">runmedic</a></h3>
-      <p>Доктор для обучения моделей. Читает логи TensorBoard, MLflow, W&B и stdout, находит NaN, переобучение, простаивающую GPU и утечки памяти и говорит, что поправить в коде. CLI на PyPI и скилл для AI-агентов.</p>
-      <a href="https://pypi.org/project/runmedic/">
-        <img src="https://img.shields.io/pypi/v/runmedic?style=for-the-badge&logo=pypi&logoColor=white&label=pypi" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/vincere-mori/clickstream-analytics/">Clickstream Analytics</a></h3>
-      <p>Сквозной ML-пайплайн: Generator >> Kafka >> Spark >> ClickHouse >> Airflow >> XGBoost >> FastAPI.</p>
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/vincere-mori/ml-engineer-roadmap/">ML Engineer Roadmap</a></h3>
-      <p>Путь до оффера ML-инженера на российском рынке: 11 разделов-чек-листов, стек компаний, зарплаты и собесы. Внутри ML Coach, скилл для агентов, который проверяет уровень и гоняет по пробным собесам.</p>
-      <a href="https://github.com/vincere-mori/ml-engineer-roadmap/stargazers">
-        <img src="https://img.shields.io/github/stars/vincere-mori/ml-engineer-roadmap?style=for-the-badge&logo=github&label=%E2%98%85" />
-      </a>
+    <td width="50%" valign="top">
+      <a href="https://github.com/vincere-mori/ai-engineer-roadmap"><img width="100%" src="https://raw.githubusercontent.com/vincere-mori/ai-engineer-roadmap/main/assets/roadmap.svg" alt="AI Engineer Roadmap 2027" /></a>
+      <p>Ассистент на Python с поиском по документам, памятью диалога и оценкой ответов.</p>
+      <a href="https://github.com/vincere-mori/ai-engineer-roadmap#маршрут">12 недель</a> / <a href="https://github.com/vincere-mori/ai-engineer-roadmap#первый-эксперимент">Практика без API</a>
     </td>
   </tr>
 </table>
+
+### Инструменты для разработки и ML
+
+| Проект | Что делает |
+| --- | --- |
+| [AgentMemory Diff](https://github.com/vincere-mori/agent-memory-diff) | Находит в истории Git изменения функции, связанные ошибки и тесты. Работает как CLI и MCP-сервер. |
+| [runmedic](https://github.com/vincere-mori/runmedic) | Ищет NaN, переобучение и простои GPU в логах обучения. [PyPI](https://pypi.org/project/runmedic/) |
+| [csvscope](https://github.com/vincere-mori/csvscope) | Показывает, где pandas и DuckDB по-разному прочитали один CSV. [Пример отчёта](https://github.com/vincere-mori/csvscope/releases/download/v0.1.0/orders-report.html) |
+| [Clickstream Analytics](https://github.com/vincere-mori/clickstream-analytics) | Обрабатывает события в Kafka и Spark, хранит их в ClickHouse и отдаёт прогноз покупки через FastAPI. |
 
 ### Приложения и визуализация
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/vincere-mori/lictor/">Lictor</a></h3>
-      <p>Менеджер задач с несколькими уровнями напоминаний. Работает в браузере и на Android.</p>
-      <a href="https://sinemora.vercel.app/">
-        <img src="https://img.shields.io/badge/%D0%B4%D0%B5%D0%BC%D0%BE-000?style=for-the-badge&logo=vercel&logoColor=white" />
-      </a>
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/vincere-mori/stellar-cartography/">Stellar Cartography</a></h3>
-      <p>Интерактивная карта галактики на WebGL: туманности на raymarching, чёрные дыры, кротовые норы и досье на объекты.</p>
-      <a href="https://vincere-mori.github.io/stellar-cartography/">
-        <img src="https://img.shields.io/badge/%D0%B4%D0%B5%D0%BC%D0%BE-e8943a?style=for-the-badge&logo=githubpages&logoColor=white" />
-      </a>
-    </td>
-  </tr>
-</table>
+| Проект | Что делает |
+| --- | --- |
+| [Мимо](https://github.com/vincere-mori/mimo) | Пропускает рекламу в плеерах Rutube и VK Видео в браузере. |
+| [Lumen](https://github.com/vincere-mori/lumen) | Трекер привычек и задач с таймером фокусировки и обзором недели. [Открыть](https://vincere-mori.github.io/lumen/) |
+| [Lictor](https://github.com/vincere-mori/lictor) | Усиливает напоминания о задаче, если её откладывать. [Открыть](https://sinemora.vercel.app/) |
+| [Stellar Cartography](https://github.com/vincere-mori/stellar-cartography) | Карта Млечного Пути на WebGL с полётами к звёздам и туманностям. [Открыть](https://vincere-mori.github.io/stellar-cartography/) |
 
 [Все репозитории](https://github.com/vincere-mori?tab=repositories)
 
