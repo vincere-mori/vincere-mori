@@ -165,8 +165,8 @@ Open for freelance, collabs, or just talk — reach me out on **[Telegram](https
 
 <!-- QUOTE_START -->
 <p align="center">
-  <em>“He that is faithful in that which is least is faithful also in much.”</em><br>
-  <sup>— Luke 16:10</sup>
+  <em>“For where your treasure is, there will your heart be also.”</em><br>
+  <sup>— Matthew 6:21</sup>
 </p>
 <!-- QUOTE_END -->
 
