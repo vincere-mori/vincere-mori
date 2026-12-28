@@ -148,8 +148,8 @@ Open for freelance, collabs, or just talk — reach me out on **[Telegram](https
 
 <!-- QUOTE_START -->
 <p align="center">
-  <em>“For where your treasure is, there will your heart be also.”</em><br>
-  <sup>— Matthew 6:21</sup>
+  <em>“A merry heart doeth good like a medicine.”</em><br>
+  <sup>— Proverbs 17:22</sup>
 </p>
 <!-- QUOTE_END -->
 
