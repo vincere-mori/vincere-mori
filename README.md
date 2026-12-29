@@ -87,6 +87,7 @@
     <td width="50%" valign="top">
       <a href="https://github.com/vincere-mori/ml-engineer-roadmap"><img width="100%" src="https://raw.githubusercontent.com/vincere-mori/ml-engineer-roadmap/main/assets/roadmap.svg" alt="ML Engineer Roadmap 2027" /></a>
       <p>Распознавание цифр, прогноз оттока и выпуск модели. 61 вопрос для собеседований.</p>
+      <a href="https://github.com/vincere-mori/ml-engineer-roadmap/stargazers"><img align="right" src="https://img.shields.io/github/stars/vincere-mori/ml-engineer-roadmap?style=social" alt="Звёзды ML Engineer Roadmap" /></a>
       <a href="https://github.com/vincere-mori/ml-engineer-roadmap#план-на-год">План на год</a> / <a href="https://github.com/vincere-mori/ml-engineer-roadmap#ml-coach-тренер-для-собесов">ML Coach</a>
     </td>
     <td width="50%" valign="top">
