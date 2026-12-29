@@ -155,8 +155,8 @@ Open for freelance, collabs, or just talk — reach me out on **[Telegram](https
 
 <!-- QUOTE_START -->
 <p align="center">
-  <em>“A merry heart doeth good like a medicine.”</em><br>
-  <sup>— Proverbs 17:22</sup>
+  <em>“He that is faithful in that which is least is faithful also in much.”</em><br>
+  <sup>— Luke 16:10</sup>
 </p>
 <!-- QUOTE_END -->
 
