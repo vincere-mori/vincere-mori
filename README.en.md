@@ -34,9 +34,59 @@
 
 ## About
 
-**Data Engineer** with 3 years of commercial experience: Spark pipelines, Kafka streaming, Greenplum, ClickHouse. Now moving toward ML Engineering. Focused on high-load systems, applied ML and clean data architecture. Studied at ITMO University. In my spare time I build small, meaningful products.
+I’m a data engineer with three years of experience working with Spark, Kafka, Greenplum and ClickHouse. I studied at ITMO. I’m moving into ML engineering and sharing practice problems here.
 
 ---
+
+## 2027 roadmaps
+
+<a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/README.en.md">
+  <picture>
+    <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/vincere-mori/ml-engineer-roadmap/main/assets/cover.svg?v=2027b">
+    <img width="100%" alt="ML Engineer Roadmap 2027" src="https://raw.githubusercontent.com/vincere-mori/ml-engineer-roadmap/main/assets/profile.svg">
+  </picture>
+</a>
+
+A store has 2,000 customers and time for 100 calls. Who would you put on the list?
+
+<a href="https://github.com/vincere-mori/ml-engineer-roadmap/stargazers"><img align="right" src="https://img.shields.io/github/stars/vincere-mori/ml-engineer-roadmap?style=social" alt="ML Engineer Roadmap stars" /></a>
+
+[Chapter 1](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/01_foundations.md) / [Map](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/README.en.md#map) / [Review](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/review.md)
+
+<a href="https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/README.en.md">
+  <picture>
+    <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/vincere-mori/ai-engineer-roadmap/main/assets/cover.svg?v=2027b">
+    <img width="100%" alt="AI Engineer Roadmap 2027" src="https://raw.githubusercontent.com/vincere-mori/ai-engineer-roadmap/main/assets/profile.svg">
+  </picture>
+</a>
+
+Build a delivery assistant that checks orders and knows when to ask a human.
+
+<a href="https://github.com/vincere-mori/ai-engineer-roadmap/stargazers"><img align="right" src="https://img.shields.io/github/stars/vincere-mori/ai-engineer-roadmap?style=social" alt="AI Engineer Roadmap stars" /></a>
+
+[Chapter 1](https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/docs/en/01_service.md) / [Map](https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/README.en.md#map) / [Review](https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/docs/en/review.md)
+
+## Featured projects
+
+### Developer tools and ML
+
+| Project | What it does |
+| --- | --- |
+| [AgentMemory Diff](https://github.com/vincere-mori/agent-memory-diff) | Finds changes to a function, past regressions and related tests in Git. Runs as a CLI or MCP server. |
+| [runmedic](https://github.com/vincere-mori/runmedic) | Detects NaNs, overfitting and idle GPUs in training logs. [PyPI](https://pypi.org/project/runmedic/) |
+| [csvscope](https://github.com/vincere-mori/csvscope) | Shows where pandas and DuckDB disagree when reading a CSV. [Sample report](https://github.com/vincere-mori/csvscope/releases/download/v0.1.0/orders-report.html) |
+| [Clickstream Analytics](https://github.com/vincere-mori/clickstream-analytics) | Processes events with Kafka and Spark, stores them in ClickHouse and serves purchase predictions via FastAPI. |
+
+### Apps and visualizations
+
+| Project | What it does |
+| --- | --- |
+| [Mimo](https://github.com/vincere-mori/mimo) | Skips ads in the Rutube and VK Video web players. |
+| [Lumen](https://github.com/vincere-mori/lumen) | Tracks habits and tasks with a focus timer and weekly review. [Open](https://vincere-mori.github.io/lumen/) |
+| [Lictor](https://github.com/vincere-mori/lictor) | Escalates reminders when you keep putting off a task. [Open](https://sinemora.vercel.app/) |
+| [Stellar Cartography](https://github.com/vincere-mori/stellar-cartography) | Explore the Milky Way in WebGL and fly to stars and nebulae. [Open](https://vincere-mori.github.io/stellar-cartography/) |
+
+[All repositories](https://github.com/vincere-mori?tab=repositories)
 
 ## Stack
 
@@ -75,49 +125,6 @@
 <img src="https://img.shields.io/badge/tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white" />
 <img src="https://img.shields.io/badge/javascript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
 <img src="https://img.shields.io/badge/p5.js-ED225D?style=flat-square&logo=p5dotjs&logoColor=white" />
-
----
-
-## Featured projects
-
-### 2027 roadmaps
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/README.en.md"><img width="100%" src="https://raw.githubusercontent.com/vincere-mori/ml-engineer-roadmap/main/assets/cover.svg" alt="ML Engineer Roadmap 2027" /></a>
-      <p>Which 100 of 2,000 customers should get a call? Compare a model with a simple rule and see who makes the list.</p>
-      <a href="https://github.com/vincere-mori/ml-engineer-roadmap/stargazers"><img align="right" src="https://img.shields.io/github/stars/vincere-mori/ml-engineer-roadmap?style=social" alt="ML Engineer Roadmap stars" /></a>
-      <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/README.en.md#map">Map</a> / <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/review.md">Project review</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/README.en.md"><img width="100%" src="https://raw.githubusercontent.com/vincere-mori/ai-engineer-roadmap/main/assets/cover.svg" alt="AI Engineer Roadmap 2027" /></a>
-      <p>Build a delivery assistant and trace three questions it stopped answering after an update.</p>
-      <a href="https://github.com/vincere-mori/ai-engineer-roadmap/stargazers"><img align="right" src="https://img.shields.io/github/stars/vincere-mori/ai-engineer-roadmap?style=social" alt="AI Engineer Roadmap stars" /></a>
-      <a href="https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/README.en.md#map">Map</a> / <a href="https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/docs/en/review.md">Project review</a>
-    </td>
-  </tr>
-</table>
-
-### Developer tools and ML
-
-| Project | What it does |
-| --- | --- |
-| [AgentMemory Diff](https://github.com/vincere-mori/agent-memory-diff) | Finds changes to a function, past regressions and related tests in Git. Runs as a CLI or MCP server. |
-| [runmedic](https://github.com/vincere-mori/runmedic) | Detects NaNs, overfitting and idle GPUs in training logs. [PyPI](https://pypi.org/project/runmedic/) |
-| [csvscope](https://github.com/vincere-mori/csvscope) | Shows where pandas and DuckDB disagree when reading a CSV. [Sample report](https://github.com/vincere-mori/csvscope/releases/download/v0.1.0/orders-report.html) |
-| [Clickstream Analytics](https://github.com/vincere-mori/clickstream-analytics) | Processes events with Kafka and Spark, stores them in ClickHouse and serves purchase predictions via FastAPI. |
-
-### Apps and visualizations
-
-| Project | What it does |
-| --- | --- |
-| [Mimo](https://github.com/vincere-mori/mimo) | Skips ads in the Rutube and VK Video web players. |
-| [Lumen](https://github.com/vincere-mori/lumen) | Tracks habits and tasks with a focus timer and weekly review. [Open](https://vincere-mori.github.io/lumen/) |
-| [Lictor](https://github.com/vincere-mori/lictor) | Escalates reminders when you keep putting off a task. [Open](https://sinemora.vercel.app/) |
-| [Stellar Cartography](https://github.com/vincere-mori/stellar-cartography) | Explore the Milky Way in WebGL and fly to stars and nebulae. [Open](https://vincere-mori.github.io/stellar-cartography/) |
-
-[All repositories](https://github.com/vincere-mori?tab=repositories)
 
 ---
 
