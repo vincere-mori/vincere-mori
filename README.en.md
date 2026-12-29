@@ -88,11 +88,12 @@
       <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/README.en.md"><img width="100%" src="https://raw.githubusercontent.com/vincere-mori/ml-engineer-roadmap/main/assets/roadmap.svg" alt="ML Engineer Roadmap 2027" /></a>
       <p>Digit recognition, churn prediction and model deployment. Includes 61 interview questions.</p>
       <a href="https://github.com/vincere-mori/ml-engineer-roadmap/stargazers"><img align="right" src="https://img.shields.io/github/stars/vincere-mori/ml-engineer-roadmap?style=social" alt="ML Engineer Roadmap stars" /></a>
-      <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/README.en.md#12-month-plan">12-month plan</a> / <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/README.en.md#ml-coach-interview-trainer">ML Coach</a>
+      <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/README.en.md#12-month-plan">12-month plan</a> / <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/README.en.md#interview-practice">Interview prep</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/README.en.md"><img width="100%" src="https://raw.githubusercontent.com/vincere-mori/ai-engineer-roadmap/main/assets/roadmap.svg" alt="AI Engineer Roadmap 2027" /></a>
       <p>Build a Python assistant with document retrieval, conversation memory and answer evaluation.</p>
+      <a href="https://github.com/vincere-mori/ai-engineer-roadmap/stargazers"><img align="right" src="https://img.shields.io/github/stars/vincere-mori/ai-engineer-roadmap?style=social" alt="AI Engineer Roadmap stars" /></a>
       <a href="https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/README.en.md#curriculum">12-week plan</a> / <a href="https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/README.en.md#first-experiment">Offline lab</a>
     </td>
   </tr>
