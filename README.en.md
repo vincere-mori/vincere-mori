@@ -47,11 +47,10 @@ I’m a data engineer with three years of experience working with Spark, Kafka, 
   </picture>
 </a>
 
-A store has 2,000 customers and time for 100 calls. Who would you put on the list?
-
-<a href="https://github.com/vincere-mori/ml-engineer-roadmap/stargazers"><img align="right" src="https://img.shields.io/github/stars/vincere-mori/ml-engineer-roadmap?style=social" alt="ML Engineer Roadmap stars" /></a>
-
-[Chapter 1](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/01_foundations.md) / [Map](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/README.en.md#map) / [Review](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/review.md)
+<p>
+  <a href="https://github.com/vincere-mori/ml-engineer-roadmap/stargazers"><img align="right" src="https://img.shields.io/github/stars/vincere-mori/ml-engineer-roadmap?style=social" alt="ML Engineer Roadmap stars" /></a>
+  A store has 2,000 customers and time for 100 calls. Who would you put on the list?
+</p>
 
 <a href="https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/README.en.md">
   <picture>
@@ -60,11 +59,10 @@ A store has 2,000 customers and time for 100 calls. Who would you put on the lis
   </picture>
 </a>
 
-Build a delivery assistant that checks orders and knows when to ask a human.
-
-<a href="https://github.com/vincere-mori/ai-engineer-roadmap/stargazers"><img align="right" src="https://img.shields.io/github/stars/vincere-mori/ai-engineer-roadmap?style=social" alt="AI Engineer Roadmap stars" /></a>
-
-[Chapter 1](https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/docs/en/01_service.md) / [Map](https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/README.en.md#map) / [Review](https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/docs/en/review.md)
+<p>
+  <a href="https://github.com/vincere-mori/ai-engineer-roadmap/stargazers"><img align="right" src="https://img.shields.io/github/stars/vincere-mori/ai-engineer-roadmap?style=social" alt="AI Engineer Roadmap stars" /></a>
+  Build a delivery assistant that checks orders and knows when to ask a human.
+</p>
 
 ## Featured projects
 

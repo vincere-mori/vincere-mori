@@ -47,11 +47,10 @@
   </picture>
 </a>
 
-У магазина 2 000 клиентов и время на 100 звонков. Кому позвонить?
-
-<a href="https://github.com/vincere-mori/ml-engineer-roadmap/stargazers"><img align="right" src="https://img.shields.io/github/stars/vincere-mori/ml-engineer-roadmap?style=social" alt="Звёзды ML Engineer Roadmap" /></a>
-
-[Глава 1](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/01_foundations.md) / [Карта](https://github.com/vincere-mori/ml-engineer-roadmap#карта) / [Разбор](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/review.md)
+<p>
+  <a href="https://github.com/vincere-mori/ml-engineer-roadmap/stargazers"><img align="right" src="https://img.shields.io/github/stars/vincere-mori/ml-engineer-roadmap?style=social" alt="Звёзды ML Engineer Roadmap" /></a>
+  У магазина 2 000 клиентов и время на 100 звонков. Кому позвонить?
+</p>
 
 <a href="https://github.com/vincere-mori/ai-engineer-roadmap">
   <picture>
@@ -60,11 +59,10 @@
   </picture>
 </a>
 
-Как научить помощника проверять заказы и вовремя звать оператора?
-
-<a href="https://github.com/vincere-mori/ai-engineer-roadmap/stargazers"><img align="right" src="https://img.shields.io/github/stars/vincere-mori/ai-engineer-roadmap?style=social" alt="Звёзды AI Engineer Roadmap" /></a>
-
-[Глава 1](https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/docs/ru/01_service.md) / [Карта](https://github.com/vincere-mori/ai-engineer-roadmap#карта) / [Разбор](https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/docs/ru/review.md)
+<p>
+  <a href="https://github.com/vincere-mori/ai-engineer-roadmap/stargazers"><img align="right" src="https://img.shields.io/github/stars/vincere-mori/ai-engineer-roadmap?style=social" alt="Звёзды AI Engineer Roadmap" /></a>
+  Как научить помощника проверять заказы и вовремя звать оператора?
+</p>
 
 ## Проекты
 
