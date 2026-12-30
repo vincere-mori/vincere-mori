@@ -89,11 +89,27 @@ I’m a data engineer with three years of experience working with Spark, Kafka, 
 | [csvscope](https://github.com/vincere-mori/csvscope) | Shows where pandas and DuckDB disagree when reading a CSV. [Sample report](https://github.com/vincere-mori/csvscope/releases/download/v0.1.0/orders-report.html) |
 | [Clickstream Analytics](https://github.com/vincere-mori/clickstream-analytics) | Processes events with Kafka and Spark, stores them in ClickHouse and serves purchase predictions via FastAPI. |
 
+### Browser extensions
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://vincere-mori.github.io/kasseta/en/"><img width="100%" src="https://raw.githubusercontent.com/vincere-mori/vincere-mori/main/assets/kasseta-en.svg" alt="Kasseta"></a>
+      <p>Save a video as MP4 or just the audio as MP3. Works with RUTUBE, VK Video and YouTube.</p>
+      <a href="https://vincere-mori.github.io/kasseta/en/"><b>Install</b></a> &nbsp; / &nbsp; <a href="https://github.com/vincere-mori/kasseta">GitHub</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://vincere-mori.github.io/mimo/"><img width="100%" src="https://raw.githubusercontent.com/vincere-mori/vincere-mori/main/assets/mimo-en.svg" alt="Mimo"></a>
+      <p>Skips ads on RUTUBE and VK Video. Uses timestamps in the description to skip sponsor segments.</p>
+      <a href="https://vincere-mori.github.io/mimo/"><b>Install</b></a> &nbsp; / &nbsp; <a href="https://github.com/vincere-mori/mimo">GitHub</a>
+    </td>
+  </tr>
+</table>
+
 ### Apps and visualizations
 
 | Project | What it does |
 | --- | --- |
-| [Mimo](https://github.com/vincere-mori/mimo) | Skips ads in the Rutube and VK Video web players. |
 | [Lumen](https://github.com/vincere-mori/lumen) | Tracks habits and tasks with a focus timer and weekly review. [Open](https://vincere-mori.github.io/lumen/) |
 | [Lictor](https://github.com/vincere-mori/lictor) | Escalates reminders when you keep putting off a task. [Open](https://sinemora.vercel.app/) |
 | [Stellar Cartography](https://github.com/vincere-mori/stellar-cartography) | Explore the Milky Way in WebGL and fly to stars and nebulae. [Open](https://vincere-mori.github.io/stellar-cartography/) |

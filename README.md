@@ -89,11 +89,27 @@
 | [csvscope](https://github.com/vincere-mori/csvscope) | Показывает, где pandas и DuckDB по-разному прочитали один CSV. [Пример отчёта](https://github.com/vincere-mori/csvscope/releases/download/v0.1.0/orders-report.html) |
 | [Clickstream Analytics](https://github.com/vincere-mori/clickstream-analytics) | Обрабатывает события в Kafka и Spark, хранит их в ClickHouse и отдаёт прогноз покупки через FastAPI. |
 
+### Расширения для браузера
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://vincere-mori.github.io/kasseta/"><img width="100%" src="https://raw.githubusercontent.com/vincere-mori/vincere-mori/main/assets/kasseta.svg" alt="Кассета"></a>
+      <p>Сохраняет видео с RUTUBE, VK Видео и YouTube в MP4. Если нужен только звук, можно выбрать MP3.</p>
+      <a href="https://vincere-mori.github.io/kasseta/"><b>Установить</b></a> &nbsp; / &nbsp; <a href="https://github.com/vincere-mori/kasseta">GitHub</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://vincere-mori.github.io/mimo/"><img width="100%" src="https://raw.githubusercontent.com/vincere-mori/vincere-mori/main/assets/mimo.svg" alt="Мимо"></a>
+      <p>Пропускает рекламу на RUTUBE и VK Видео. Находит интеграции по таймкодам в описании ролика.</p>
+      <a href="https://vincere-mori.github.io/mimo/"><b>Установить</b></a> &nbsp; / &nbsp; <a href="https://github.com/vincere-mori/mimo">GitHub</a>
+    </td>
+  </tr>
+</table>
+
 ### Приложения и визуализация
 
 | Проект | Что делает |
 | --- | --- |
-| [Мимо](https://github.com/vincere-mori/mimo) | Пропускает рекламу в плеерах Rutube и VK Видео в браузере. |
 | [Lumen](https://github.com/vincere-mori/lumen) | Трекер привычек и задач с таймером фокусировки и обзором недели. [Открыть](https://vincere-mori.github.io/lumen/) |
 | [Lictor](https://github.com/vincere-mori/lictor) | Усиливает напоминания о задаче, если её откладывать. [Открыть](https://sinemora.vercel.app/) |
 | [Stellar Cartography](https://github.com/vincere-mori/stellar-cartography) | Карта Млечного Пути на WebGL с полётами к звёздам и туманностям. [Открыть](https://vincere-mori.github.io/stellar-cartography/) |
