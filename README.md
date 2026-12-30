@@ -42,8 +42,8 @@
 
 <a href="https://github.com/vincere-mori/ml-engineer-roadmap">
   <picture>
-    <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/vincere-mori/ml-engineer-roadmap/main/assets/cover.svg?v=2027b">
-    <img width="100%" alt="ML Engineer Roadmap 2027" src="https://raw.githubusercontent.com/vincere-mori/ml-engineer-roadmap/main/assets/profile.svg">
+    <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/vincere-mori/vincere-mori/main/assets/ml-roadmap-mobile.svg">
+    <img width="100%" alt="ML Engineer Roadmap 2027" src="https://raw.githubusercontent.com/vincere-mori/vincere-mori/main/assets/ml-roadmap.svg">
   </picture>
 </a>
 
@@ -54,8 +54,8 @@
 
 <a href="https://github.com/vincere-mori/ai-engineer-roadmap">
   <picture>
-    <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/vincere-mori/ai-engineer-roadmap/main/assets/cover.svg?v=2027b">
-    <img width="100%" alt="AI Engineer Roadmap 2027" src="https://raw.githubusercontent.com/vincere-mori/ai-engineer-roadmap/main/assets/profile.svg">
+    <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/vincere-mori/vincere-mori/main/assets/ai-roadmap-mobile.svg">
+    <img width="100%" alt="AI Engineer Roadmap 2027" src="https://raw.githubusercontent.com/vincere-mori/vincere-mori/main/assets/ai-roadmap.svg">
   </picture>
 </a>
 
