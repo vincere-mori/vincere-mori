@@ -1,5 +1,8 @@
 <div align="center">
-  <img src="assets/guts.gif" alt="Guts facing the flames" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/ascent.jpg">
+    <img src="assets/ascent.webp" alt="A winged climber on a snowy slope under shooting stars" width="324" />
+  </picture>
 </div>
 
 <h1 align="center">Periculum in mora</h1>
@@ -181,7 +184,10 @@ Open for freelance, collabs, or just talk — reach me out on **[Telegram](https
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/vincere-mori/vincere-mori/main/assets/mandylion.svg" alt="The Saviour Not Made by Hands, drawn ring by ring" width="380" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/water.jpg">
+    <img src="assets/water.webp" alt="Jesus on the water and the disciples in a boat" width="324" />
+  </picture>
 </p>
 
 <!-- QUOTE_START -->

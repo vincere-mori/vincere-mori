@@ -1,5 +1,8 @@
 <div align="center">
-  <img src="assets/guts.gif" alt="Гатс на фоне огня" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/ascent.jpg">
+    <img src="assets/ascent.webp" alt="Альпинист с крыльями на снежном склоне под падающими звёздами" width="324" />
+  </picture>
 </div>
 
 <h1 align="center">Periculum in mora</h1>
@@ -179,7 +182,10 @@
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/vincere-mori/vincere-mori/main/assets/mandylion.svg" alt="Спас Нерукотворный, нарисованный кольцо за кольцом" width="380" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/water.jpg">
+    <img src="assets/water.webp" alt="Иисус на воде и ученики в лодке" width="324" />
+  </picture>
 </p>
 
 <!-- QUOTE_START -->
