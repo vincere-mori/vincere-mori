@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExMm1yZHdnYmkxam5uYmdnY2U2ZmVuaTBzMXZsajh0dnkwbHpzbDdqZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/pUp9Nb1czvHMY/giphy.gif" />
+  <img src="assets/guts.gif" alt="Guts facing the flames" />
 </div>
 
 <h1 align="center">Periculum in mora</h1>
@@ -94,7 +94,7 @@ I’m a data engineer with three years of experience working with Spark, Kafka, 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://vincere-mori.github.io/kasseta/en/"><img width="100%" src="https://raw.githubusercontent.com/vincere-mori/vincere-mori/main/assets/kasseta-en.svg" alt="Kasseta"></a>
+      <a href="https://vincere-mori.github.io/kasseta/en/"><img width="100%" src="assets/kasseta-en.gif" alt="Kasseta"></a>
       <p>Save a video as MP4 or just the audio as MP3. Works with RUTUBE, VK Video and YouTube.</p>
       <a href="https://vincere-mori.github.io/kasseta/en/"><b>Install</b></a> &nbsp; / &nbsp; <a href="https://github.com/vincere-mori/kasseta">GitHub</a>
     </td>

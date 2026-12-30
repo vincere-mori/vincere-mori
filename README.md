@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExMm1yZHdnYmkxam5uYmdnY2U2ZmVuaTBzMXZsajh0dnkwbHpzbDdqZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/pUp9Nb1czvHMY/giphy.gif" />
+  <img src="assets/guts.gif" alt="Гатс на фоне огня" />
 </div>
 
 <h1 align="center">Periculum in mora</h1>
@@ -94,7 +94,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://vincere-mori.github.io/kasseta/"><img width="100%" src="https://raw.githubusercontent.com/vincere-mori/vincere-mori/main/assets/kasseta.svg" alt="Кассета"></a>
+      <a href="https://vincere-mori.github.io/kasseta/"><img width="100%" src="assets/kasseta.gif" alt="Кассета"></a>
       <p>Сохраняет видео с RUTUBE, VK Видео и YouTube в MP4. Если нужен только звук, можно выбрать MP3.</p>
       <a href="https://vincere-mori.github.io/kasseta/"><b>Установить</b></a> &nbsp; / &nbsp; <a href="https://github.com/vincere-mori/kasseta">GitHub</a>
     </td>
