@@ -66,11 +66,25 @@
 
 ## Проекты
 
+<a href="https://agentmemory-diff.onrender.com/">
+  <picture>
+    <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/vincere-mori/vincere-mori/main/assets/agentmemory-mobile.svg">
+    <img width="100%" alt="AgentMemory Diff для GitHub. В Safari над клавиатурой осталось 500 пикселей из 840." src="https://raw.githubusercontent.com/vincere-mori/vincere-mori/main/assets/agentmemory.svg">
+  </picture>
+</a>
+
+<p>
+  <a href="https://github.com/vincere-mori/agent-memory-diff/stargazers"><img align="right" src="https://img.shields.io/github/stars/vincere-mori/agent-memory-diff?style=social" alt="Звёзды AgentMemory Diff" /></a>
+  Если в PR вернулся старый баг, бот покажет коммит с исправлением и связанный тест.
+  Сразу после установки он проверит до 10 последних PR без комментариев.
+</p>
+
+[**Демо**](https://agentmemory-diff.onrender.com/) / [Установить бота](https://github.com/apps/agentmemory-diff/installations/new) / [MCP и CLI](https://github.com/vincere-mori/agent-memory-diff)
+
 ### Инструменты для разработки и ML
 
 | Проект | Что делает |
 | --- | --- |
-| [AgentMemory Diff](https://github.com/vincere-mori/agent-memory-diff) | Находит в истории Git изменения функции, связанные ошибки и тесты. Работает как CLI и MCP-сервер. |
 | [runmedic](https://github.com/vincere-mori/runmedic) | Ищет NaN, переобучение и простои GPU в логах обучения. [PyPI](https://pypi.org/project/runmedic/) |
 | [csvscope](https://github.com/vincere-mori/csvscope) | Показывает, где pandas и DuckDB по-разному прочитали один CSV. [Пример отчёта](https://github.com/vincere-mori/csvscope/releases/download/v0.1.0/orders-report.html) |
 | [Clickstream Analytics](https://github.com/vincere-mori/clickstream-analytics) | Обрабатывает события в Kafka и Spark, хранит их в ClickHouse и отдаёт прогноз покупки через FastAPI. |

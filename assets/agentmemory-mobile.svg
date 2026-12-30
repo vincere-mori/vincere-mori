@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="760" height="260" viewBox="0 0 760 260" role="img" aria-labelledby="title desc">
+  <title id="title">AgentMemory Diff / GitHub App</title>
+  <desc id="desc">In the Safari demo the keyboard leaves 500 of 840 pixels visible.</desc>
+  <defs>
+    <clipPath id="trim"><rect width="760" height="260" rx="8"/></clipPath>
+    <linearGradient id="paper" x2="1" y2=".18">
+      <stop stop-color="#f9efea"/><stop offset="1" stop-color="#f5e4dd"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#56514c"/><stop offset=".026" stop-color="#e5ded1"/>
+      <stop offset=".06" stop-color="#8a8075"/><stop offset=".32" stop-color="#f7efe0"/>
+      <stop offset=".72" stop-color="#a69a8a"/><stop offset=".93" stop-color="#fdf7f1"/>
+      <stop offset=".98" stop-color="#84796a"/><stop offset="1" stop-color="#575049"/>
+    </linearGradient>
+    <pattern id="key" width="17" height="24" patternUnits="userSpaceOnUse">
+      <rect x="1.4" y="2" width="14.2" height="20" rx="3" fill="#9497a0"/>
+      <rect x="1.4" y="1" width="14.2" height="19.5" rx="3" fill="#fff"/>
+    </pattern>
+    <path id="body" d="M0-84H194V140Q194 173 161 173H33Q0 173 0 140Z"/>
+    <path id="display" d="M10-84H184V139Q184 163 160 163H34Q10 163 10 139Z"/>
+    <clipPath id="screen"><use xlink:href="#display"/></clipPath>
+  </defs>
+  <g clip-path="url(#trim)" font-family="Arial,Helvetica,sans-serif" fill="#251e1b">
+    <rect width="760" height="260" fill="url(#paper)"/>
+    <g transform="translate(33 20)">
+      <path d="M2 5H33M2 15H15" fill="none" stroke="#251e1b" stroke-width="4"/>
+      <path d="M27 15v3q0 9-10 9H5m7-6-7 6 7 6" stroke="#b12c30" stroke-width="3" fill="none"/>
+      <circle cx="27" cy="15" r="5" fill="#b12c30"/>
+      <text x="50" y="26" font-family="Consolas,'Courier New',monospace" font-weight="bold" font-size="32" letter-spacing="-1" fill="#a52c2b">GitHub App</text>
+    </g>
+    <text font-family="Georgia,'Times New Roman',serif" font-size="70" font-weight="bold" letter-spacing="-3" x="29" y="139"><tspan textLength="462" lengthAdjust="spacingAndGlyphs">AgentMemory</tspan><tspan x="29" y="215" fill="#ac2f2a" font-style="italic" textLength="136" lengthAdjust="spacingAndGlyphs">Diff</tspan></text>
+    <g transform="translate(539 58) rotate(-10 97 86)">
+      <use xlink:href="#body" transform="translate(6 6)" fill="#a77561" opacity=".18"/>
+      <use xlink:href="#body" fill="url(#edge)" stroke="#3b3431" stroke-width="2"/>
+      <use xlink:href="#body" transform="translate(4 -4) scale(.959 1)" fill="#181818"/>
+      <g clip-path="url(#screen)">
+        <use xlink:href="#display" fill="#fcfbf8"/>
+        <rect x="67" y="-38" width="110" height="26" rx="13" fill="#315f9a"/>
+        <path d="M77-25h15m4 0h33m4 0h34" fill="none" stroke="white" stroke-width="3.5"/>
+        <rect x="18" y="-7" width="65" height="17" rx="8" fill="#e4e4e9"/>
+        <path d="M27 1h12m4 0h29" fill="none" stroke="#8e8f95" stroke-width="2"/>
+        <rect x="19" y="18" width="156" height="26" rx="13" fill="#fff" stroke="#b32e2b" stroke-width="1.7"/>
+        <path d="M31 24v14" stroke="#b32e2b" stroke-width="2.6"/>
+        <circle cx="162" cy="31" r="9.5" fill="#b32e2b"/>
+        <path d="M162 36V26m-4 4 4-4 4 4" fill="none" stroke="white" stroke-width="1.75"/>
+        <path d="M10 51H184V163H10Z" fill="#d6d8de"/>
+        <path d="M10 51H184" stroke="#a8a8af"/>
+        <g transform="translate(12 54)">
+          <path d="M0 0h170v24H0z" fill="url(#key)"/>
+          <path d="M0 24h153v24H0z" fill="url(#key)" transform="translate(8.5)"/>
+          <rect x="0" y="49" width="23" height="20" rx="3" fill="#aeb4c0"/>
+          <rect x="146" y="49" width="24" height="20" rx="3" fill="#aeb4c0"/>
+          <path d="M0 48h119v24H0z" transform="translate(25.5)" fill="url(#key)"/>
+          <path d="M6 60l6-6 6 6h-3v4H9v-4zM151 59l4-4h10v8h-10z" stroke="#505360" fill="none" stroke-width="1.2"/>
+          <g font-size="8.7" fill="#353742" text-anchor="middle">
+            <text x="8.5 25.5 42.5 59.5 76.5 93.5 110.5 127.5 144.5 161.5" y="14">QWERTYUIOP</text>
+            <text x="17 34 51 68 85 102 119 136 153" y="38">ASDFGHJKL</text>
+            <text x="34 51 68 85 102 119 136" y="62">ZXCVBNM</text>
+          </g>
+          <rect x="0" y="73" width="40" height="19" rx="4" fill="#aeb4c0"/>
+          <rect x="44" y="73" width="82" height="19" rx="4" fill="white"/>
+          <rect x="130" y="73" width="40" height="19" rx="4" fill="#aeb4c0"/>
+          <path d="M157 78v5h-13l3-3m-3 3 3 3" stroke="#434550" stroke-width="1.4" fill="none"/>
+          <text x="13" y="86" font-size="9" fill="#353742">123</text>
+        </g>
+        <rect x="62" y="155" width="70" height="3.5" rx="2"/>
+      </g>
+    </g>
+    <g transform="translate(311 185)" font-family="Consolas,'Courier New',monospace" letter-spacing="-1" font-size="32" font-weight="bold">
+      <text x="0" y="0" fill="#766863">840 px</text>
+      <path d="M-3-4 110-12" stroke="#b32e2b" stroke-width="2.5"/>
+      <text y="38" fill="#ab2624">500 px</text>
+      <path d="M122 28h72q12 0 12-12v-35q0-12 12-12h27" fill="none" stroke="#b32e2b" stroke-width="2"/>
+      <circle cx="245" cy="-31" r="5" fill="#b32e2b"/>
+    </g>
+  </g>
+</svg>

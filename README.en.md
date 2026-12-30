@@ -66,11 +66,25 @@ I’m a data engineer with three years of experience working with Spark, Kafka, 
 
 ## Featured projects
 
+<a href="https://agentmemory-diff.onrender.com/">
+  <picture>
+    <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/vincere-mori/vincere-mori/main/assets/agentmemory-mobile.svg">
+    <img width="100%" alt="AgentMemory Diff for GitHub. With the keyboard open, only 500 of 840 pixels are visible in Safari." src="https://raw.githubusercontent.com/vincere-mori/vincere-mori/main/assets/agentmemory.svg">
+  </picture>
+</a>
+
+<p>
+  <a href="https://github.com/vincere-mori/agent-memory-diff/stargazers"><img align="right" src="https://img.shields.io/github/stars/vincere-mori/agent-memory-diff?style=social" alt="AgentMemory Diff stars" /></a>
+  If a PR brings back a bug, the bot links to the original fix and its test.
+  After installation, it checks up to 10 recent PRs without posting comments.
+</p>
+
+[**Demo**](https://agentmemory-diff.onrender.com/) / [Install the app](https://github.com/apps/agentmemory-diff/installations/new) / [MCP and CLI](https://github.com/vincere-mori/agent-memory-diff)
+
 ### Developer tools and ML
 
 | Project | What it does |
 | --- | --- |
-| [AgentMemory Diff](https://github.com/vincere-mori/agent-memory-diff) | Finds changes to a function, past regressions and related tests in Git. Runs as a CLI or MCP server. |
 | [runmedic](https://github.com/vincere-mori/runmedic) | Detects NaNs, overfitting and idle GPUs in training logs. [PyPI](https://pypi.org/project/runmedic/) |
 | [csvscope](https://github.com/vincere-mori/csvscope) | Shows where pandas and DuckDB disagree when reading a CSV. [Sample report](https://github.com/vincere-mori/csvscope/releases/download/v0.1.0/orders-report.html) |
 | [Clickstream Analytics](https://github.com/vincere-mori/clickstream-analytics) | Processes events with Kafka and Spark, stores them in ClickHouse and serves purchase predictions via FastAPI. |
