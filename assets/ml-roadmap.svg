@@ -4,10 +4,10 @@
   <style>
 @media (prefers-reduced-motion:no-preference){
 
- .cap,.face{animation:lift 10s cubic-bezier(.44,0,.2,1) var(--wait) infinite;transform-origin:0 0}
+ .cap,.face{animation:lift 5.2s cubic-bezier(.44,0,.2,1) var(--wait) infinite;transform-origin:0 0}
  .face{animation-name:depth}
- @keyframes lift{0%,4%,41%,100%{transform:translateY(0)}14%,20%{transform:translateY(var(--depth))}}
- @keyframes depth{0%,4%,41%,100%{transform:scaleY(1)}14%,20%{transform:scaleY(var(--base))}}
+ @keyframes lift{0%,2%,66%,100%{transform:translateY(0)}20%,28%{transform:translateY(var(--depth))}}
+ @keyframes depth{0%,2%,66%,100%{transform:scaleY(1)}20%,28%{transform:scaleY(var(--base))}}
 }
 </style>
   <defs>
