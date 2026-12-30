@@ -1,7 +1,9 @@
 <div align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/ascent.jpg">
-    <img src="assets/ascent.webp" alt="Альпинист с крыльями на снежном склоне под падающими звёздами" width="324" />
+    <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="assets/ascent.jpg">
+    <source media="(max-width: 700px)" srcset="assets/ascent.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/ascent-wide.jpg">
+    <img src="assets/ascent-wide.webp" alt="Альпинист с крыльями на снежном склоне под падающими звёздами" width="100%" />
   </picture>
 </div>
 
@@ -183,8 +185,10 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/water.jpg">
-    <img src="assets/water.webp" alt="Иисус на воде и ученики в лодке" width="324" />
+    <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="assets/water.jpg">
+    <source media="(max-width: 700px)" srcset="assets/water.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/water-wide.jpg">
+    <img src="assets/water-wide.webp" alt="Иисус на воде и ученики в лодке" width="100%" />
   </picture>
 </p>
 

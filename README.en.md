@@ -1,7 +1,9 @@
 <div align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/ascent.jpg">
-    <img src="assets/ascent.webp" alt="A winged climber on a snowy slope under shooting stars" width="324" />
+    <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="assets/ascent.jpg">
+    <source media="(max-width: 700px)" srcset="assets/ascent.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/ascent-wide.jpg">
+    <img src="assets/ascent-wide.webp" alt="A winged climber on a snowy slope under shooting stars" width="100%" />
   </picture>
 </div>
 
@@ -185,8 +187,10 @@ Open for freelance, collabs, or just talk — reach me out on **[Telegram](https
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/water.jpg">
-    <img src="assets/water.webp" alt="Jesus on the water and the disciples in a boat" width="324" />
+    <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="assets/water.jpg">
+    <source media="(max-width: 700px)" srcset="assets/water.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/water-wide.jpg">
+    <img src="assets/water-wide.webp" alt="Jesus on the water and the disciples in a boat" width="100%" />
   </picture>
 </p>
 
