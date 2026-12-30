@@ -155,8 +155,8 @@ Open for freelance, collabs, or just talk — reach me out on **[Telegram](https
 
 <!-- QUOTE_START -->
 <p align="center">
-  <em>“He that is faithful in that which is least is faithful also in much.”</em><br>
-  <sup>— Luke 16:10</sup>
+  <em>“Prove all things; hold fast that which is good.”</em><br>
+  <sup>— 1 Thessalonians 5:21</sup>
 </p>
 <!-- QUOTE_END -->
 
