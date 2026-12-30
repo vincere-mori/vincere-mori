@@ -115,6 +115,7 @@ I’m a data engineer with three years of experience working with Spark, Kafka, 
 
 | Project | What it does |
 | --- | --- |
+| [Tonuus](https://tonuus.vercel.app/) | Blood pressure diary with voice input, medication reminders and PDF reports for your doctor. [RuStore](https://www.rustore.ru/catalog/app/com.tonuus.app) |
 | [Marcus](https://github.com/vincere-mori/marcus) | A daily quote in Russian or English. Save favorites and read offline. [Open](https://vincere-mori.github.io/marcus/) / [RuStore](https://www.rustore.ru/catalog/app/com.vinceremori.marcus) |
 | [Lumen](https://github.com/vincere-mori/lumen) | Tracks habits and tasks with a focus timer and weekly review. [Open](https://vincere-mori.github.io/lumen/) |
 | [Lictor](https://github.com/vincere-mori/lictor) | Escalates reminders when you keep putting off a task. [Open](https://sinemora.vercel.app/) |

@@ -115,6 +115,7 @@
 
 | Проект | Что делает |
 | --- | --- |
+| [Тонус](https://tonuus.vercel.app/) | Дневник давления с голосовым вводом, напоминаниями о лекарствах и PDF-отчётом для врача. [RuStore](https://www.rustore.ru/catalog/app/com.tonuus.app) |
 | [Marcus](https://github.com/vincere-mori/marcus) | Цитата дня на русском и английском. Можно сохранять в избранное и читать офлайн. [Открыть](https://vincere-mori.github.io/marcus/) / [RuStore](https://www.rustore.ru/catalog/app/com.vinceremori.marcus) |
 | [Lumen](https://github.com/vincere-mori/lumen) | Трекер привычек и задач с таймером фокусировки и обзором недели. [Открыть](https://vincere-mori.github.io/lumen/) |
 | [Lictor](https://github.com/vincere-mori/lictor) | Усиливает напоминания о задаче, если её откладывать. [Открыть](https://sinemora.vercel.app/) |
