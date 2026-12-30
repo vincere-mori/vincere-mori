@@ -110,6 +110,7 @@ I’m a data engineer with three years of experience working with Spark, Kafka, 
 
 | Project | What it does |
 | --- | --- |
+| [Marcus](https://github.com/vincere-mori/marcus) | A daily quote in Russian or English. Save favorites and read offline. [Open](https://vincere-mori.github.io/marcus/) / [RuStore](https://www.rustore.ru/catalog/app/com.vinceremori.marcus) |
 | [Lumen](https://github.com/vincere-mori/lumen) | Tracks habits and tasks with a focus timer and weekly review. [Open](https://vincere-mori.github.io/lumen/) |
 | [Lictor](https://github.com/vincere-mori/lictor) | Escalates reminders when you keep putting off a task. [Open](https://sinemora.vercel.app/) |
 | [Stellar Cartography](https://github.com/vincere-mori/stellar-cartography) | Explore the Milky Way in WebGL and fly to stars and nebulae. [Open](https://vincere-mori.github.io/stellar-cartography/) |

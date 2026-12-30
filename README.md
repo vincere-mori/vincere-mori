@@ -110,6 +110,7 @@
 
 | Проект | Что делает |
 | --- | --- |
+| [Marcus](https://github.com/vincere-mori/marcus) | Цитата дня на русском и английском. Можно сохранять в избранное и читать офлайн. [Открыть](https://vincere-mori.github.io/marcus/) / [RuStore](https://www.rustore.ru/catalog/app/com.vinceremori.marcus) |
 | [Lumen](https://github.com/vincere-mori/lumen) | Трекер привычек и задач с таймером фокусировки и обзором недели. [Открыть](https://vincere-mori.github.io/lumen/) |
 | [Lictor](https://github.com/vincere-mori/lictor) | Усиливает напоминания о задаче, если её откладывать. [Открыть](https://sinemora.vercel.app/) |
 | [Stellar Cartography](https://github.com/vincere-mori/stellar-cartography) | Карта Млечного Пути на WebGL с полётами к звёздам и туманностям. [Открыть](https://vincere-mori.github.io/stellar-cartography/) |
