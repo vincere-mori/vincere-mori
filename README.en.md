@@ -197,8 +197,8 @@ Open for freelance, collabs, or just talk — reach me out on **[Telegram](https
 
 <!-- QUOTE_START -->
 <p align="center">
-  <em>“Prove all things; hold fast that which is good.”</em><br>
-  <sup>— 1 Thessalonians 5:21</sup>
+  <em>“Let all your things be done with charity.”</em><br>
+  <sup>— 1 Corinthians 16:14</sup>
 </p>
 <!-- QUOTE_END -->
 
